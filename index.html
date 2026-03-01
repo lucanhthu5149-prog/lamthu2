@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dịch vụ | 12A2</title>
+    <style>
+        :root {
+            --primary: #ff0055; /* Neon Crimson */
+            --secondary: #00d2ff; /* Electric Blue */
+            --bg: #05070a;
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --text: #000000;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Inter', system-ui, -apple-system, sans-serif; 
+            background: white; 
+            color: var(--text); 
+            line-height: 1.6;
+        }
+
+        /* Thanh tiến trình Led Crimson - 28% */
+        .progress-container { 
+            width: 80%; height: 4px; background: rgba(255,255,255,0.05); 
+            position: fixed; top: 0; z-index: 9999; 
+        }
+        .progress-bar { 
+            width: 28%; 
+            height: 100%; 
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            box-shadow: 0 0 15px var(--primary);
+        }
+
+        header { 
+            padding: 60px 20px; 
+            text-align: center; transparent;
+        }
+        header h1 { 
+            font-size: 2.2rem; 
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+        }
+
+        /* Navigation Glassmorphism */
+        nav { 
+            background: lightblue;
+            backdrop-filter: blur(15px);
+            position: sticky; top: 4px; z-index: 1000;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        nav ul { max-width: 1300px; margin: 0 auto; list-style: none; display: flex; justify-content: center; flex-wrap: wrap; }
+        nav a { display: block; padding: 18px 20px; text-decoration: none; color: #64748b; font-weight: 700; font-size: 1.0rem; text-transform: uppercase; transition: 0.3s; }
+        nav a:hover { color: var(--primary); }
+        .active { color: var(--primary) !important; border-bottom: 2px solid var(--primary); }
+
+        main { max-width: 1100px; margin: 50px auto; padding: 0 20px; }
+        
+        .intro-context { 
+            background: var(--card-bg);
+            padding: 30px; 
+            border-radius: 15px; 
+            border: 1px solid rgba(255, 0, 85, 0.2);
+            margin-bottom: 40px;
+            text-align: center;
+            font-size: 1.2rem;
+        }
+
+        /* Tech Item Layout */
+        .tech-item {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 60px;
+            background: var(--card-bg);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .tech-item:nth-child(even) { flex-direction: row-reverse; }
+        
+        .tech-img { flex: 1; min-width: 300px; }
+        .tech-img img { width: 100%; height: 100%; object-fit: cover; opacity: 0.8; }
+        
+        .tech-info { flex: 1.2; padding: 40px; min-width: 300px; }
+        .tech-info h2 { color: var(--secondary); margin-bottom: 15px; font-size: 1.7rem; }
+        .tech-info p { color: #000000; margin-bottom: 20px; font-size:1.2rem }
+
+        .diagram-nexus {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(0,0,0,0.3);
+            border: 1px dashed rgba(0, 210, 255, 0.3);
+            border-radius: 12px;
+            font-size: 1.0rem;
+            color: #000000;
+            text-align: center;
+        }
+
+        footer { padding: 60px; text-align: center; color: #000000; border-top: 1px solid rgba(255,255,255,0.05); }
+        strong {font-size: 1.2rem}
+        l {font-size: 1.2rem}
+    </style>
+</head>
+<body>
+
+<div class="progress-container"><div class="progress-bar"></div></div>
+
+<header>
+    <h1>CHUYỂN ĐỔI SỐ - ĐỘNG LỰC XÃ HỘI</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="https://lucanhthu5149-prog.github.io/HuongnghiepCNTT-lucanhthu12a2t">TRANG CHỦ</a></li>
+        <li><a href="https://lucanhthu5149-prog.github.io/dichvucntt1/" class="active">DỊCH VỤ</a></li>
+        <li><a href="https://lucanhthu5149-prog.github.io/quantricntt/">QUẢN TRỊ</a></li>
+        <li><a href="https://lucanhthu5149-prog.github.io/phanmemcntt/">PHẦN MỀM</a></li>
+        <li><a href="https://lucanhthu5149-prog.github.io/chuyendoiso/">CHUYỂN ĐỔI SỐ</a></li>
+        <li><a href="https://lucanhthu5149-prog.github.io/ungdungcntt/">ỨNG DỤNG CNTT</a></li>
+        <li><a href="https://lucanhthu5149-prog.github.io/lienhe/">LIÊN HỆ</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="intro-context">
+        <p>Nhóm ngành dịch vụ trong CNTT giữ vai trò hỗ trợ, duy trì và tối ưu hệ thống công nghệ cho xã hội hiện đại.</p>
+    </section>
+
+    <div class="tech-item">
+        <div class="tech-img">
+            <img src="https://media.istockphoto.com/id/1214111373/vi/anh/trong-c%C6%A1-s%E1%BB%9F-nghi%C3%AAn-c%E1%BB%A9u-c%C3%B4ng-ngh%E1%BB%87-n%E1%BB%AF-gi%C3%A1m-%C4%91%E1%BB%91c-d%E1%BB%B1-%C3%A1n-n%C3%B3i-chuy%E1%BB%87n-v%E1%BB%9Bi-k%E1%BB%B9-s%C6%B0-tr%C6%B0%E1%BB%9Fng-h%E1%BB%8D-t%C6%B0-v%E1%BA%A5n-m%C3%A1y.jpg?s=612x612&w=0&k=20&c=fgkKUGvCAUcKzmAtXQfitbVL107XD-fyvqnji2QI8GA=" >
+        </div>
+        <div class="tech-info">
+            <h2>Kỹ thuật viên CNTT</h2>
+           <strong>Công việc:</strong><br>
+                <ul>
+                    <li><l>Khắc phục lỗi, sửa chữa máy tính.</l></li>
+                    <li><l>Tư vấn mua sắm, nâng cấp phần cứng và phần mềm.</l></li>
+                    <li><l>Lắp đặt thiết bị, thiết lập kết nối mạng.</l></li>
+                    <li><l>Quản lý thiết bị mạng, ngoại vi (máy in, máy chiếu).</l></li>
+                    <li><l>Cài đặt phần mềm và hướng dẫn sử dụng thiết bị số.</l></li>
+                </ul>
+                <p><strong>Yêu cầu:</strong> <l>Kiến thức về phần cứng, phần mềm hệ thống (hệ điều hành, phần mềm tiện ích) và mạng máy tính.</l><br>
+                
+                <strong>Đào tạo:</strong> <l>Kỹ thuật máy tính, Mạng máy tính.</l><br>
+                
+                <strong>Cơ hội:</strong> <l>Vị trí có nhu cầu tuyển dụng cao, phù hợp cho người mới vào nghề.</l>
+            
+
+        </div>
+    </div>
+    <div class="tech-item">
+        <div class="tech-img">
+            <img src="https://static-images.vnncdn.net/files/publish/2023/10/5/hon-1000-ky-su-an-toan-thong-tin-tu-lo-dao-tao-ptit-467.jpg?width=0&s=6uj6ncZ0UN5mGbsq-2c9fg" alt="IoT Tech">
+        </div>
+        <div class="tech-info">
+            <h2>Kỹ sư an toàn thông tin</h2>
+           <l><strong>Công việc:</strong></l><br>
+                <ul>
+                    <l><li>Xây dựng và duy trì giải pháp bảo mật.</li></l>
+                    <l><li>Thiết lập quy định an toàn dữ liệu.</li></l>
+                    <l><li>Theo dõi và báo động xâm nhập.</li></l>
+                    <l><li>Lập kế hoạch xử lý sự cố.</li></l>
+                    <l><li>Vá lỗ hổng an ninh.</li></l>
+                </ul>
+                
+                <l><strong>Yêu cầu:</strong> Hiểu biết sâu về hệ điều hành, giao thức mạng, cơ sở dữ liệu và các công cụ bảo mật (mã hóa, tường lửa).</l><br>
+                
+                <l><strong>Tố chất:</strong> Cẩn thận, chịu áp lực cao, tinh thần sáng tạo.</l><br>
+                
+                <l><strong>Đào tạo:</strong> Chuyên ngành An toàn thông tin.</l><br>
+                
+                <l><strong>Cơ hội:</strong> Nhu cầu nhân lực tăng mạnh do chuyển đổi số quốc gia.</l>
+        </div>
+    </div>
+
+    
+
+    
+
+<footer>
+    DỰ ÁN ĐỊNH HƯỚNG NGHỀ NGHIỆP | LỚP 12A2 - THPT BÌNH PHÚ
+    <br>Người thiết kế hệ thống: Lục Anh Thư
+</footer>
+
+</body>
+</html>
